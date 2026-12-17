@@ -1,0 +1,21 @@
+@font-face{font-family:Jelly;src:url(a/nunito_jelly.ttf);font-weight:900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;
+background:linear-gradient(#30125945,#291250db),url(a/valley.png) center/cover #301259;
+color:white;text-align:center;font:17px/1.5 system-ui,sans-serif}
+main{width:min(510px,94vw);padding:24px 0}
+img{display:block;width:min(64%,250px);margin:0 auto 48px;filter:drop-shadow(0 5px 5px #34116163)}
+section{padding:0 clamp(16px,5vw,36px) 25px;border:3px solid #ffdc84;border-radius:32px;
+background:linear-gradient(#633798,#301363);box-shadow:inset 0 4px 8px #ffffff42,0 12px 34px #1905377a}
+svg{display:block;width:68px;padding:12px;margin:-35px auto 12px;border:3px solid #fff4bb;border-radius:50%;
+background:linear-gradient(#85ee66,#079658);fill:none;stroke:white;stroke-width:3;stroke-linecap:round;
+box-shadow:0 6px 12px #19053766}
+.fail svg{background:linear-gradient(#ffb642,#d54b36)}
+h1{font:900 clamp(24px,6.6vw,32px)/1.15 Jelly,system-ui;color:#ffe795;margin:0;text-shadow:0 3px 4px #280c56}
+.notice{background:#1c0c484d;padding:14px;border-radius:16px;font-size:15px}
+.contact{display:block;background:linear-gradient(#77ddff,#278be9 65%,#1855ad);border-radius:20px;
+color:white;text-decoration:none;padding:14px 6px;font:900 18px Jelly,system-ui;text-shadow:0 2px 3px #144498;
+box-shadow:inset 0 2px 3px #ffffffad,0 4px 10px #18063d66}
+.info{display:inline-block;margin-top:18px;color:#ffe795;font-size:15px}
+a:focus-visible{outline:3px solid white;outline-offset:3px}
+@media(max-height:720px){img{width:150px}main{padding:12px 0}}
